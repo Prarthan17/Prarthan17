@@ -1,5 +1,5 @@
 Hello there, I'm K P Prarthan 👋
-I'm a final-year Computer Science student with a strong passion for solving complex problems. My academic background has given me a solid foundation in both theoretical concepts like data structures and algorithms, and practical skills in various programming languages.
+I'm a Computer Science Graduate  with a strong passion for solving complex problems. My academic background has given me a solid foundation in both theoretical concepts like data structures and algorithms, and practical skills in various programming languages.
 
 🔭 I'm currently building a smart timetable generator that uses a genetic algorithm to create optimized, conflict-free schedules. This project is a great way to showcase my skills in AI and machine learning.
 
